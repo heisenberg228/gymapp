@@ -1,0 +1,12 @@
+{
+  "name": "Lift Log – Personal Workout Tracker",
+  "short_name": "Lift Log",
+  "description": "A personal, offline-first gym workout tracker.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#101312",
+  "theme_color": "#101312",
+  "icons": [
+    {"src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
